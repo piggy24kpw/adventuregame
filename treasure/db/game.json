@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "0082",
+      "name": "mtk",
+      "password": "password"
+    },
+    {
+      "id": "efa0",
+      "username": "root",
+      "password": "root"
+    }
+  ],
+  "user_moves": [],
+  "user_settings": []
+}
